@@ -11,9 +11,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout code
-      uses: actions/checkout@master
+      uses: actions/checkout@v7
     - name: Checking PHP syntax error
-      uses: overtrue/phplint@master
+      uses: overtrue/phplint@9.8.4
       with:
         path: .
         options: --exclude=*.log
